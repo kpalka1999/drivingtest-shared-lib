@@ -57,6 +57,13 @@ public enum ErrorCode {
     MEDIA_NOT_FOUND,
     MEDIA_PATH_TRAVERSAL,
 
+    // ── Blog ──────────────────────────────────────────────────────────────────
+    BLOG_POST_NOT_FOUND,
+    BLOG_VERSION_CONFLICT,                // the client saved an outdated copy
+    BLOG_SLUG_TAKEN,
+    BLOG_SLUG_LOCKED,                     // address of a published post cannot change
+    BLOG_POST_STATE_INVALID,
+
     // ── Payment lifecycle ─────────────────────────────────────────────────────
     PAYMENT_FAILED,
     PAYMENT_PROVIDER_UNAVAILABLE,

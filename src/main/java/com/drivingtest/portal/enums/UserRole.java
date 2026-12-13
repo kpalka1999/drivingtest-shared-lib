@@ -4,5 +4,7 @@ package com.drivingtest.portal.enums;
 public enum UserRole {
     STUDENT,
     INSTRUCTOR,
-    ADMIN
+    ADMIN,
+    /** Writes blog posts and submits them for approval; no other elevated access. */
+    SEO
 }
